@@ -2341,10 +2341,6 @@ body::before {
 }
 
 
-/* ========================================
-   COMPLEX SYSTEMS PAGE
-   ======================================== */
-
 .complex-page {
     min-height: 100vh;
 }
@@ -2620,4 +2616,72 @@ body::before {
     object-fit: cover;
     object-position: center;
     border-radius: inherit;
+}
+
+.cs-results {
+    margin-top: 4rem;
+}
+
+.cs-result-group {
+    margin: 0 0 4.5rem;
+    padding: 0 0 3rem;
+    border-bottom: 1px solid rgba(184, 183, 181, 0.16);
+}
+
+.cs-result-group:last-child {
+    border-bottom: 0;
+}
+
+.cs-result-number {
+    margin: 0 0 1.25rem;
+    color: #a69a9d;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.cs-result-group h3 {
+    margin: 2.2rem 0 1.1rem;
+    font-size: clamp(1.05rem, 1.8vw, 1.4rem);
+    font-weight: 400;
+    letter-spacing: 0.015em;
+}
+
+.cs-result-figure {
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid rgba(184, 183, 181, 0.18);
+    border-radius: 1.2rem;
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.cs-result-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 720px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+@media (max-width: 700px) {
+    .cs-results {
+        margin-top: 2.5rem;
+    }
+
+    .cs-result-group {
+        margin-bottom: 3rem;
+        padding-bottom: 2rem;
+    }
+
+    .cs-result-figure {
+        border-radius: 0.8rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cs-result-figure img {
+        transition: none;
+    }
 }
